@@ -126,11 +126,11 @@ The application is then exposed through an ngrok tunnel to generate a public acc
 
 ### Chat Interface
 
-![Chat Interface](screenshots/chat-interface.png)
+![Chat Interface](screenshots/Screenshot%202026-12-27%20223533.png)
 
 ### Quiz Generation
 
-![Quiz Generation](screenshots/quiz-generation.png)
+![Quiz Generation](screenshots/Screenshot%202026-12-27%20223559.png)
 
 ---
 
